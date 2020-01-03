@@ -21,7 +21,7 @@
 
 Я запускаю отредактированный PHP из-под Far Manager. При первом запуске винда спрашивает, что делать с неизвестным ей *php файлом. Прошу её запускать батник [php-far.cmd](https://github.com/oleg-milantiev/lathe4d.php/blob/master/php-far.cmd) (идёт в комплекте с lathe4d.php).
 
-Просто запуск файла (например, [example.php](https://github.com/oleg-milantiev/lathe4d.php/blob/master/example.php), идущего в комплекте с lathe4d.php) выведет G-Code на экран. Если нужно сохранить код в файл, то запускаем так:
+Просто запуск файла (например, [example.php](https://github.com/oleg-milantiev/lathe4d.php/blob/master/examples/example.php), идущего в комплекте с lathe4d.php) выведет G-Code на экран. Если нужно сохранить код в файл, то запускаем так:
 
 example.php > file.nc
 
@@ -45,7 +45,7 @@ example.php > file.nc
 
 ## Пример использования
 
-PHP последовательность обработки детали: [example.php](https://github.com/oleg-milantiev/lathe4d.php/blob/master/example.php). Сгенерённый G-Code: [example.nc](https://github.com/oleg-milantiev/lathe4d.php/blob/master/example.nc)
+PHP последовательность обработки детали: [example.php](https://github.com/oleg-milantiev/lathe4d.php/blob/master/examples/example.php). Сгенерённый G-Code: [example.nc](https://github.com/oleg-milantiev/lathe4d.php/blob/master/examples/example.nc)
 
 Из заготовки D36 точится такая деталь:
 
