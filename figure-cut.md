@@ -25,5 +25,7 @@ cutRight от cutLeft отличается лишь тем, будет ли к �
 * докрутить ось до кратного 360°. Обнулить её.
 
 https://www.youtube.com/watch?v=1QwdUbPAWOo
+
 https://www.youtube.com/watch?v=ki0o1i95Z4g
+
 https://www.youtube.com/watch?v=5VvM4rNUqSQ
