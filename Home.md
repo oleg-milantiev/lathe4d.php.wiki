@@ -27,7 +27,7 @@
 
 ## Фигуры обработки
 
-### [Цилиндр - $lathe->cylinder](figure-cilynder)
+* [Цилиндр - $lathe->cylinder](figure-cilynder)
 
 ### Резьба ($lathe->thread)
 
