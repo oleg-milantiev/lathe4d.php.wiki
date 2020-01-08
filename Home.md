@@ -30,4 +30,5 @@
 * [Резьба - $lathe->thread](figure-thread)
 * [Срез справа / слева / по центру - $lathe->cutRight / cutLeft / cutCenter](figure-cut)
 * [Шестигранник - $lathe->hexagon](figure-hexagon)
+* [Восьмигранник - $lathe->octagon](figure-octagon)
 * [Квадрат - $lathe->square](figure-square)
